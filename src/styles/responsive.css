@@ -1,0 +1,28 @@
+@media (max-width: 640px) {
+  .stack-sm {
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  .grid-2-sm {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1023px) {
+  .grid-2-md {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-5);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-2-lg {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-6);
+  }
+}

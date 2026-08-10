@@ -1,0 +1,14 @@
+{
+  "navbar": {
+    "home": "الرئيسية",
+    "about": "عن الكلية",
+    "departments": "الأقسام",
+    "programs": "البرامج",
+    "news": "الأخبار",
+    "announcements": "الإعلانات",
+    "faculty": "أعضاء هيئة التدريس",
+    "services": "الخدمات",
+    "events": "الفعاليات",
+    "contact": "اتصل بنا"
+  }
+}

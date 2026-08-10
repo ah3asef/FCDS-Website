@@ -1,0 +1,14 @@
+{
+  "navbar": {
+    "home": "Home",
+    "about": "About",
+    "departments": "Departments",
+    "programs": "Programs",
+    "news": "News",
+    "announcements": "Announcements",
+    "faculty": "Faculty",
+    "services": "Services",
+    "events": "Events",
+    "contact": "Contact"
+  }
+}
