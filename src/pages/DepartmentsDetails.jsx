@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import React, { useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
@@ -134,3 +135,19 @@ const DepartmentsDetails = () => {
 };
 
 export default DepartmentsDetails;
+=======
+import { useParams } from "react-router-dom";
+
+function DepartmentDetails() {
+  const { name } = useParams();
+
+  return (
+    <div>
+      <h1>Department Details</h1>
+      <p>Department Name: {name}</p>
+    </div>
+  );
+}
+
+export default DepartmentDetails;
+>>>>>>> 669b705 (add home,about,service feauture)

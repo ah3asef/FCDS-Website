@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { academicRegulations } from '../data/academicRegulations';
@@ -67,3 +68,19 @@ const Programs = () => {
 };
 
 export default Programs;
+=======
+import { useParams } from "react-router-dom";
+
+function ProgramDetails() {
+  const { name } = useParams();
+
+  return (
+    <div>
+      <h1>Program Details</h1>
+      <p>Program Name: {name}</p>
+    </div>
+  );
+}
+
+export default ProgramDetails;
+>>>>>>> 669b705 (add home,about,service feauture)
