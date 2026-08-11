@@ -10,5 +10,160 @@
     "services": "Services",
     "events": "Events",
     "contact": "Contact"
+  },
+
+  "footer": {
+    "aboutTitle": "About the Faculty",
+    "aboutDescription": "The Faculty of Computing and Data Science supports teaching, research, and innovation in computing and data science.",
+    "quickLinksTitle": "Quick Links",
+    "contactTitle": "Contact & Socials",
+    "email": "Email: fcds-dean@alexu.edu.eg",
+    "facebook": "Facebook",
+    "youtube": "YouTube",
+    "copyright": "© {{year}} FCDS. All rights reserved."
+  },
+
+  "common": {
+    "loading": "Loading data...",
+    "empty": "No content available.",
+    "error": "An error occurred while loading the data.",
+    "retry": "Retry",
+    "backToHome": "Back to Home",
+    "pageNotFound": "Page not found",
+    "pageNotFoundDescription": "The page you are looking for does not exist."
+  },
+
+  "home": {
+    "hero": {
+      "subtitle": "Faculty of Computing and Data Science",
+      "title": "Building the Future Through Technology",
+      "description": "Discover our academic programs, services, and opportunities in computing and data science.",
+      "learnMore": "Learn More",
+      "explorePrograms": "Explore Programs",
+      "imageAlt": "Faculty of Computing and Data Science"
+    },
+
+    "introduction": {
+      "title": "About Our Faculty",
+      "description": "The Faculty of Computing and Data Science provides a modern academic environment that combines computing, data science, and technology.",
+      "learnMore": "Learn More"
+    },
+
+    "news": {
+      "title": "Latest News",
+      "description": "Stay updated with the latest news and activities.",
+      "readMore": "Read More",
+      "viewAll": "View All News"
+    },
+
+    "announcements": {
+      "title": "Announcements",
+      "description": "Stay updated with the latest announcements.",
+      "readMore": "Read More",
+      "viewAll": "View All Announcements"
+    },
+
+    "programs": {
+      "title": "Our Programs",
+      "description": "Explore our academic programs and discover the opportunities they offer.",
+      "learnMore": "Learn More",
+      "viewAll": "View All Programs"
+    },
+
+    "statistics": {
+      "title": "Our Faculty in Numbers",
+      "description": "A quick look at our faculty and academic community.",
+      "programs": "Academic Programs",
+      "students": "Students",
+      "faculty": "Faculty Members",
+      "years": "Years of Excellence"
+    },
+
+    "services": {
+      "title": "Student Services",
+      "description": "A range of academic, technical, and administrative services designed to support every student.",
+      "viewAll": "View All Services"
+    },
+
+    "quickLinks": {
+      "title": "Quick Links",
+      "description": "Quick access to the most important faculty resources.",
+      "links": {
+        "departments": "Departments",
+        "programs": "Programs",
+        "announcements": "Announcements",
+        "events": "Events",
+        "faculty": "Faculty Members",
+        "contact": "Contact Us"
+      }
+    },
+
+    "events": {
+      "title": "Upcoming Events",
+      "description": "Don't miss the workshops, seminars, and activities happening at the faculty.",
+      "viewAll": "View All Events"
+    }
+  },
+
+  "about": {
+    "banner": {
+      "title": "About the Faculty",
+      "description": "Who we are, where we come from, and where we are heading."
+    },
+    "intro": {
+      "title": "About the Faculty",
+      "description": "The Faculty of Computing and Data Science is one of the leading faculties at Alexandria University. It provides high-quality education in computer science, data science, and information technology, preparing graduates to become innovators and leaders in the digital economy. The faculty is committed to excellence in teaching, research, and community service."
+    },
+    "history": {
+      "title": "Our History",
+      "paragraph1": "The faculty was established as part of Alexandria University's strategic plan to build national capacities in computing and data science. It began its journey with a clear mission: to offer modern academic programs that respond to the rapid changes in the technology sector.",
+      "paragraph2": "Since its establishment, the faculty has grown rapidly — expanding its academic departments, research laboratories, and student activities — while building strong partnerships with industry and academia worldwide."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "description": "To be a leading regional and international center for computing and data science education, research, and innovation, producing graduates who shape the future of technology."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "description": "To provide a supportive academic environment that combines rigorous theoretical knowledge with practical skills, encourages creativity and research, and serves the community through technology."
+    },
+    "objectives": {
+      "title": "Our Objectives",
+      "description": "The faculty works to achieve the following strategic objectives:",
+      "items": {
+        "education": "Deliver modern, internationally benchmarked academic programs.",
+        "research": "Foster high-quality research and innovation in computing and data science.",
+        "skills": "Equip students with practical skills demanded by the labor market.",
+        "community": "Serve the community and industry through knowledge transfer and technology.",
+        "quality": "Ensure continuous quality improvement in teaching, learning, and administration."
+      }
+    },
+    "statistics": {
+      "title": "The Faculty in Numbers",
+      "description": "A snapshot of our academic community.",
+      "programs": "Academic Programs",
+      "students": "Students",
+      "faculty": "Faculty Members",
+      "years": "Years of Excellence"
+    }
+  },
+
+  "services": {
+    "banner": {
+      "title": "Our Services",
+      "description": "A wide range of academic, technical, and administrative services for students, faculty members, and the community."
+    },
+    "introduction": {
+      "title": "Services for Every Student",
+      "description": "From academic advising to library resources and IT support, the faculty provides everything you need to succeed."
+    },
+    "categories": {
+      "studentServices": "Student Services",
+      "academicAdvising": "Academic Advising",
+      "library": "Library",
+      "itServices": "IT Services",
+      "studentAffairs": "Student Affairs",
+      "training": "Training Services"
+    }
   }
 }

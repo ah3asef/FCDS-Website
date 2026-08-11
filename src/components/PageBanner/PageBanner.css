@@ -1,0 +1,39 @@
+.page-banner {
+  background: var(--color-secondary);
+  color: var(--color-surface);
+}
+
+.page-banner__container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-8) var(--space-5);
+}
+
+.page-banner__title {
+  margin: 0 0 var(--space-3);
+  font-size: 44px;
+  line-height: 1.15;
+  color: var(--color-surface);
+}
+
+.page-banner__description {
+  margin: 0;
+  max-width: 720px;
+  font-size: var(--font-size-lg);
+  line-height: 1.7;
+  color: var(--color-accent);
+}
+
+@media (max-width: 640px) {
+  .page-banner__container {
+    padding: var(--space-6) var(--space-4);
+  }
+
+  .page-banner__title {
+    font-size: 32px;
+  }
+
+  .page-banner__description {
+    font-size: var(--font-size-md);
+  }
+}

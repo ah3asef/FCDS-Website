@@ -105,13 +105,13 @@ select:focus-visible {
   background: rgba(37, 99, 235, 0.18);
 }
 
-body[dir="rtl"] {
+html[dir="rtl"] body {
   direction: rtl;
   text-align: right;
   font-family: var(--font-family-ar);
 }
 
-body[dir="ltr"] {
+html[dir="ltr"] body {
   direction: ltr;
   text-align: left;
 }
