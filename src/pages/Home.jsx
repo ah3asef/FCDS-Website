@@ -33,6 +33,13 @@ const quickLinks = [
   { to: "/contact", key: "contact", Icon: Phone },
 ];
 
+const statistics = [
+  { number: "6", key: "programs" },
+  { number: "QS 2026", key: "qs" },
+  { number: "2", key: "cohorts" },
+  { number: "548K+", key: "visitors" },
+];
+
 function Home() {
   const { t, i18n } = useTranslation();
   const Arrow = i18n.language === "ar" ? ArrowLeft : ArrowRight;
@@ -97,7 +104,7 @@ function Home() {
         />
 
         <div className="home__grid">
-          {news.map((item) => (
+          {news.slice(0, 3).map((item) => (
             <NewsCard key={item.id} item={item} />
           ))}
         </div>
@@ -118,7 +125,7 @@ function Home() {
         />
 
         <div className="home__grid">
-          {announcements.map((item) => (
+          {announcements.slice(0, 3).map((item) => (
             <AnnouncementCard key={item.id} item={item} />
           ))}
         </div>
@@ -160,33 +167,14 @@ function Home() {
         />
 
         <div className="home__statistics-list">
-          <div className="home__statistics-item">
-            <strong className="home__statistics-number">120+</strong>
-            <span className="home__statistics-label">
-              {t("home.statistics.programs")}
-            </span>
-          </div>
-
-          <div className="home__statistics-item">
-            <strong className="home__statistics-number">5000+</strong>
-            <span className="home__statistics-label">
-              {t("home.statistics.students")}
-            </span>
-          </div>
-
-          <div className="home__statistics-item">
-            <strong className="home__statistics-number">200+</strong>
-            <span className="home__statistics-label">
-              {t("home.statistics.faculty")}
-            </span>
-          </div>
-
-          <div className="home__statistics-item">
-            <strong className="home__statistics-number">15+</strong>
-            <span className="home__statistics-label">
-              {t("home.statistics.years")}
-            </span>
-          </div>
+          {statistics.map((stat) => (
+            <div className="home__statistics-item" key={stat.key}>
+              <strong className="home__statistics-number">{stat.number}</strong>
+              <span className="home__statistics-label">
+                {t(`home.statistics.${stat.key}`)}
+              </span>
+            </div>
+          ))}
         </div>
       </section>
 

@@ -14,7 +14,7 @@ const events = [
       ar: "القاعة الرئيسية بالكلية",
     },
     title: {
-      en: "Orientation Day",
+      en: "New Students Orientation Day",
       ar: "يوم التهيئة للطلاب الجدد",
     },
     description: {
@@ -41,7 +41,7 @@ const events = [
       ar: "ورشة عمل الذكاء الاصطناعي وتعلم الآلة",
     },
     description: {
-      en: "Hands-on workshop on building intelligent systems using Python and modern ML frameworks.",
+      en: "Hands-on workshop on building intelligent systems using Python and modern machine learning frameworks.",
       ar: "ورشة عمل تطبيقية حول بناء الأنظمة الذكية باستخدام بايثون وأطر تعلم الآلة الحديثة.",
     },
   },
@@ -56,16 +56,16 @@ const events = [
       year: 2026,
     },
     location: {
-      en: "Innovation Center",
-      ar: "مركز الابتكار",
+      en: "Faculty Auditorium",
+      ar: "مدرج الكلية",
     },
     title: {
-      en: "Student Research Symposium",
-      ar: "ملتقى أبحاث الطلاب",
+      en: "FCDS ICPC Team — Regional Contest",
+      ar: "فريق FCDS للمسابقات البرمجية — المسابقة الإقليمية",
     },
     description: {
-      en: "Students present their research projects in computing and data science to faculty and industry judges.",
-      ar: "يعرض الطلاب مشاريعهم البحثية في الحاسبات وعلوم البيانات أمام لجنة تحكيم من الكلية والصناعة.",
+      en: "The faculty's ICPC team competes in the regional programming contest, representing the faculty in algorithmic problem solving.",
+      ar: "ينافس فريق الكلية في المسابقة البرمجية الإقليمية، ممثلًا الكلية في حل المشكلات الخوارزمية.",
     },
   },
   {
@@ -79,16 +79,16 @@ const events = [
       year: 2026,
     },
     location: {
-      en: "Main Hall",
-      ar: "القاعة الرئيسية",
+      en: "Student Activities Building",
+      ar: "مبنى الأنشطة الطلابية",
     },
     title: {
-      en: "Career & Internship Fair",
-      ar: "معرض الوظائف والتدريب العملي",
+      en: "Faculty Programming Contest",
+      ar: "مسابقة الكلية في البرمجة",
     },
     description: {
-      en: "Meet leading technology companies and explore internships, part-time roles, and graduate programs.",
-      ar: "التقِ بكبرى شركات التكنولوجيا واستكشف فرص التدريب والعمل بدوام جزئي وبرامج الدراسات العليا.",
+      en: "Students compete in algorithmic problem solving for exciting prizes and recognition.",
+      ar: "يتنافس الطلاب في حل المشكلات الخوارزمية للحصول على جوائز متميزة والتقدير.",
     },
   },
   {
@@ -125,16 +125,16 @@ const events = [
       year: 2026,
     },
     location: {
-      en: "Student Activities Building",
-      ar: "مبنى الأنشطة الطلابية",
+      en: "Faculty Main Auditorium",
+      ar: "القاعة الرئيسية بالكلية",
     },
     title: {
-      en: "Coding Competition",
-      ar: "مسابقة البرمجة",
+      en: "First Cohort Graduation Ceremony",
+      ar: "حفل تخرج الدفعات الجديدة",
     },
     description: {
-      en: "Students compete in algorithmic problem solving for exciting prizes and recognition.",
-      ar: "يتنافس الطلاب في حل المشكلات الخوارزمية للحصول على جوائز متميزة والتقدير.",
+      en: "The faculty celebrates the graduation of its newest cohorts with a formal ceremony attended by university officials, faculty members, and families.",
+      ar: "تحتفل الكلية بتخرج دفعاتها الجديدة بحفل رسمي بحضور قيادات الجامعة وأعضاء هيئة التدريس وأسر الخريجين.",
     },
   },
 ];

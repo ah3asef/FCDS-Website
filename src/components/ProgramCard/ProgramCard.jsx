@@ -17,7 +17,7 @@ function ProgramCard({ program }) {
         {getLocalized(program.description, lang)}
       </p>
 
-      <Link to={`/programs/${program.id}`} className="program-card__link">
+      <Link to="/programs" className="program-card__link">
         <span>{t("home.programs.learnMore", { defaultValue: "Learn More" })}</span>
         <Arrow size={16} aria-hidden="true" />
       </Link>

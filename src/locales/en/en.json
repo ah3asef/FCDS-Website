@@ -9,14 +9,19 @@
     "faculty": "Faculty",
     "services": "Services",
     "events": "Events",
-    "contact": "Contact"
+    "contact": "Contact",
+    "search": "Search",
+    "searchButton": "Search",
+    "primaryNav": "Primary navigation"
   },
 
   "footer": {
     "aboutTitle": "About the Faculty",
-    "aboutDescription": "The Faculty of Computing and Data Science supports teaching, research, and innovation in computing and data science.",
+    "aboutDescription": "The Faculty of Computers and Data Science at Alexandria University prepares specialized cadres in computing and data science to lead the digital transformation and serve the community through technology.",
     "quickLinksTitle": "Quick Links",
     "contactTitle": "Contact & Socials",
+    "address": "Ezbet Saad, Sidi Gaber, Alexandria, Egypt",
+    "phone": "Phone: (203) 5420744",
     "email": "Email: fcds-dean@alexu.edu.eg",
     "facebook": "Facebook",
     "youtube": "YouTube",
@@ -35,17 +40,17 @@
 
   "home": {
     "hero": {
-      "subtitle": "Faculty of Computing and Data Science",
-      "title": "Building the Future Through Technology",
-      "description": "Discover our academic programs, services, and opportunities in computing and data science.",
+      "subtitle": "Faculty of Computers and Data Science — Alexandria University",
+      "title": "Shaping the Future of Technology",
+      "description": "Alexandria University established the Faculty of Computers and Data Science to lead the way in shaping the future of technology, with advanced programs in data science, intelligent systems, business analytics, media analytics, healthcare informatics, and cybersecurity.",
       "learnMore": "Learn More",
       "explorePrograms": "Explore Programs",
-      "imageAlt": "Faculty of Computing and Data Science"
+      "imageAlt": "Faculty of Computers and Data Science"
     },
 
     "introduction": {
       "title": "About Our Faculty",
-      "description": "The Faculty of Computing and Data Science provides a modern academic environment that combines computing, data science, and technology.",
+      "description": "The Faculty of Computers and Data Science is one of the most important pillars of building the state and achieving sustainable development, offering a unique set of programs in technological specializations found in few universities worldwide.",
       "learnMore": "Learn More"
     },
 
@@ -58,7 +63,7 @@
 
     "announcements": {
       "title": "Announcements",
-      "description": "Stay updated with the latest announcements.",
+      "description": "Important notices and updates for students.",
       "readMore": "Read More",
       "viewAll": "View All Announcements"
     },
@@ -74,9 +79,9 @@
       "title": "Our Faculty in Numbers",
       "description": "A quick look at our faculty and academic community.",
       "programs": "Academic Programs",
-      "students": "Students",
-      "faculty": "Faculty Members",
-      "years": "Years of Excellence"
+      "qs": "QS World Ranking in Computer Science",
+      "cohorts": "Graduating Cohorts",
+      "visitors": "Website Visitors"
     },
 
     "services": {
@@ -112,39 +117,55 @@
     },
     "intro": {
       "title": "About the Faculty",
-      "description": "The Faculty of Computing and Data Science is one of the leading faculties at Alexandria University. It provides high-quality education in computer science, data science, and information technology, preparing graduates to become innovators and leaders in the digital economy. The faculty is committed to excellence in teaching, research, and community service."
+      "description": "The Faculty of Computers and Data Science is one of the most important pillars of building the state and achieving sustainable development. Alexandria University established it to be a leader in shaping the future of technology, offering a set of distinguished programs in technological specializations — including data science, intelligent systems, business analytics, media analytics, healthcare informatics, and cybersecurity — that have no counterpart in most universities."
     },
     "history": {
       "title": "Our History",
-      "paragraph1": "The faculty was established as part of Alexandria University's strategic plan to build national capacities in computing and data science. It began its journey with a clear mission: to offer modern academic programs that respond to the rapid changes in the technology sector.",
-      "paragraph2": "Since its establishment, the faculty has grown rapidly — expanding its academic departments, research laboratories, and student activities — while building strong partnerships with industry and academia worldwide."
+      "paragraph1": "The faculty was established as part of Alexandria University's strategic plan to build national capacities in computing and data science, driven by the rapid growth of data as a driver of innovation across all sectors. It began its journey with a clear mission: to prepare specialized cadres capable of leading the digital transformation.",
+      "paragraph2": "In 2024, the faculty celebrated the graduation of its first two cohorts (2022/2023 and 2023/2024). In 2026, the University Council honored the faculty for achieving advanced positions in the QS World University Rankings in Computer Science."
     },
     "vision": {
       "title": "Our Vision",
-      "description": "To be a leading regional and international center for computing and data science education, research, and innovation, producing graduates who shape the future of technology."
+      "description": "To provide distinguished education and scientific research in the fields of computing and data science through modern academic programs aligned with national and international quality standards, using advanced learning patterns and methods, to produce highly competitive cadres of specialists in computing and data science."
     },
     "mission": {
       "title": "Our Mission",
-      "description": "To provide a supportive academic environment that combines rigorous theoretical knowledge with practical skills, encourages creativity and research, and serves the community through technology."
+      "description": "To prepare distinguished specialized cadres and qualify professionally competitive competencies in the fields of computing and data science, through outstanding educational programs aligned with national and international quality standards, contributing to the knowledge economy, solving society's technical and informational problems, and preparing graduates capable of enabling the various labor market sectors to invest in modern technology and information techniques to serve the community."
     },
     "objectives": {
       "title": "Our Objectives",
       "description": "The faculty works to achieve the following strategic objectives:",
       "items": {
-        "education": "Deliver modern, internationally benchmarked academic programs.",
-        "research": "Foster high-quality research and innovation in computing and data science.",
-        "skills": "Equip students with practical skills demanded by the labor market.",
-        "community": "Serve the community and industry through knowledge transfer and technology.",
-        "quality": "Ensure continuous quality improvement in teaching, learning, and administration."
+        "education": "Keep pace with global academic and scientific advancement in world-class universities in the fields of computing and data science.",
+        "learners": "Elevate learners' expertise to be of high scientific and practical experience in their fields of specialization.",
+        "graduates": "Qualify graduates and provide them with cognitive skills to achieve competitiveness in computing and data science and contribute to community service.",
+        "curriculum": "Link programs through integrated study materials representing the latest scientific and technical developments in the field.",
+        "bridge": "Integrate scientific programs and build bridges between computer science, information technology, and data science.",
+        "consulting": "Participate in providing consulting, training, and educational programs in computing to strengthen the faculty's role in community service.",
+        "research": "Establish and stimulate scientific research among students and faculty members to contribute to the sustainable development of society.",
+        "training": "Provide greater space for students for practical and laboratory training that meets work requirements in all state institutions."
+      }
+    },
+    "values": {
+      "title": "Our Values",
+      "description": "The values that guide the faculty's work and academic life:",
+      "items": {
+        "creativity": "Creativity & Innovation",
+        "quality": "Quality & Excellence",
+        "teamwork": "Teamwork & Team Spirit",
+        "belonging": "Belonging & Commitment",
+        "freedom": "Freedom of Thought",
+        "fairness": "Justice & Equal Opportunity",
+        "integrity": "Integrity & Transparency"
       }
     },
     "statistics": {
       "title": "The Faculty in Numbers",
       "description": "A snapshot of our academic community.",
       "programs": "Academic Programs",
-      "students": "Students",
-      "faculty": "Faculty Members",
-      "years": "Years of Excellence"
+      "qs": "QS World Ranking in Computer Science",
+      "cohorts": "Graduating Cohorts",
+      "visitors": "Website Visitors"
     }
   },
 
