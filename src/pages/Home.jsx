@@ -1,7 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import {
-  Building2,
   GraduationCap,
   Megaphone,
   CalendarDays,
@@ -11,11 +10,11 @@ import {
   ArrowLeft,
 } from "lucide-react";
 import "../styles/Home.css";
-import heroImage from "../assets/hero.png";
+import heroImage from "../assets/FCDS_Alexandria_University.jpg";
 import SectionTitle from "../components/SectionTitle/SectionTitle";
 import NewsCard from "../components/NewsCard/NewsCard";
 import AnnouncementCard from "../components/AnnouncementCard/AnnouncementCard";
-import DepartmentCard from "../components/DepartmentCard/DepartmentCard";
+import HomeDepartmentCard from "../components/HomeDepartmentCard/HomeDepartmentCard";
 import ServiceCard from "../components/ServiceCard/ServiceCard";
 import EventCard from "../components/EventCard/EventCard";
 import news from "../data/news";
@@ -25,7 +24,6 @@ import services from "../data/services";
 import events from "../data/events";
 
 const quickLinks = [
-  { to: "/departments", key: "departments", Icon: Building2 },
   { to: "/programs", key: "programs", Icon: GraduationCap },
   { to: "/announcements", key: "announcements", Icon: Megaphone },
   { to: "/events", key: "events", Icon: CalendarDays },
@@ -42,7 +40,8 @@ const statistics = [
 
 function Home() {
   const { t, i18n } = useTranslation();
-  const Arrow = i18n.language === "ar" ? ArrowLeft : ArrowRight;
+  const lang = i18n.language?.startsWith("ar") ? "ar" : "en";
+  const Arrow = lang === "ar" ? ArrowLeft : ArrowRight;
 
   return (
     <main className="home">
@@ -76,11 +75,7 @@ function Home() {
         </div>
 
         <div className="home__hero-image">
-          <img
-            src={heroImage}
-            alt={t("home.hero.imageAlt")}
-            loading="eager"
-          />
+          <img src={heroImage} alt={t("home.hero.imageAlt")} loading="eager" />
         </div>
       </section>
 
@@ -147,15 +142,8 @@ function Home() {
 
         <div className="home__grid">
           {departments.map((department) => (
-            <DepartmentCard key={department.id} department={department} />
+            <HomeDepartmentCard key={department.id} department={department} />
           ))}
-        </div>
-
-        <div className="home__section-action">
-          <Link to="/departments" className="home__section-link">
-            <span>{t("home.departments.viewAll")}</span>
-            <Arrow size={16} aria-hidden="true" />
-          </Link>
         </div>
       </section>
 

@@ -16,16 +16,10 @@
   },
 
   "footer": {
-    "aboutTitle": "About the Faculty",
-    "aboutDescription": "The Faculty of Computers and Data Science at Alexandria University prepares specialized cadres in computing and data science to lead the digital transformation and serve the community through technology.",
-    "quickLinksTitle": "Quick Links",
-    "contactTitle": "Contact & Socials",
+    "aboutTitle": "Faculty of Computers and Data Science",
     "address": "Ezbet Saad, Sidi Gaber, Alexandria, Egypt",
-    "phone": "Phone: (203) 5420744",
     "email": "Email: fcds-dean@alexu.edu.eg",
-    "facebook": "Facebook",
-    "youtube": "YouTube",
-    "copyright": "© {{year}} FCDS. All rights reserved."
+    "copyright": "© {{year}} Faculty of Computers and Data Science. All rights reserved."
   },
 
   "common": {
@@ -66,6 +60,12 @@
       "description": "Important notices and updates for students.",
       "readMore": "Read More",
       "viewAll": "View All Announcements"
+    },
+
+    "departments": {
+      "title": "Our Departments",
+      "description": "Explore our academic departments and programs.",
+      "viewDetails": "View Details"
     },
 
     "programs": {

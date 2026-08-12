@@ -1,86 +1,112 @@
-<<<<<<< HEAD
-import React from 'react';
+import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { ChevronDown } from 'lucide-react';
 import { academicRegulations } from '../data/academicRegulations';
+import '../styles/Programs.css';
 
 const Programs = () => {
   const { i18n } = useTranslation();
   const lang = i18n.language?.startsWith('ar') ? 'ar' : 'en';
 
+  const [openCategories, setOpenCategories] = useState([]);
+  const [openSections, setOpenSections] = useState([]);
+
+  const toggleCategory = (id) =>
+    setOpenCategories((prev) =>
+      prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]
+    );
+
+  const toggleSection = (key) =>
+    setOpenSections((prev) =>
+      prev.includes(key) ? prev.filter((item) => item !== key) : [...prev, key]
+    );
+
   return (
-    <div className="container py-5" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
-      {/* Header Section */}
-      <div className="text-center mb-5">
-        <h1 className="fw-bold text-primary mb-3">
-          {lang === 'ar' ? 'اللوائح ونظام الدراسة' : 'Academic Regulations & Systems'}
-        </h1>
-        <p className="text-muted col-md-8 mx-auto lead fs-6">
-          {lang === 'ar'
-            ? 'دليلك الشامل للقواعد الأكاديمية، نظام التقييم، شروط التخرج، والدراسات العليا بالكلية.'
-            : 'Your comprehensive guide to academic bylaws, grading systems, graduation requirements, and postgraduate studies.'}
-        </p>
-      </div>
+    <div className="programs" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
+      <div className="programs__container">
+        {/* Header */}
+        <header className="programs__header">
+          <h1 className="programs__title">
+            {lang === 'ar' ? 'اللوائح ونظام الدراسة' : 'Academic Regulations & Systems'}
+          </h1>
+          <p className="programs__intro">
+            {lang === 'ar'
+              ? 'دليلك الشامل للقواعد الأكاديمية، نظام التقييم، شروط التخرج، والدراسات العليا بالكلية.'
+              : 'Your comprehensive guide to academic bylaws, grading systems, graduation requirements, and postgraduate studies.'}
+          </p>
+        </header>
 
-      {/* Regulations Cards */}
-      <div className="row g-4">
-        {academicRegulations.map((category) => (
-          <div key={category.id} className="col-12 mb-4">
-            <div className="card border-0 shadow-sm rounded-4 p-4">
-              <h2 className="h3 fw-bold text-primary mb-2">
-                {category.title[lang]}
+        {/* Categories */}
+        {academicRegulations.map((category) => {
+          const categoryOpen = openCategories.includes(category.id);
+          return (
+            <section className="programs__section" key={category.id}>
+              <h2 className="programs__category-title">
+                <button
+                  type="button"
+                  className={`programs__toggle${categoryOpen ? ' programs__toggle--open' : ''}`}
+                  onClick={() => toggleCategory(category.id)}
+                  aria-expanded={categoryOpen}
+                  aria-controls={`sections-${category.id}`}
+                >
+                  <span>
+                    <span className="programs__category-name">{category.title[lang]}</span>
+                    <span className="programs__category-description">
+                      {category.description[lang]}
+                    </span>
+                  </span>
+                  <ChevronDown
+                    size={28}
+                    strokeWidth={1.75}
+                    className="programs__toggle-icon"
+                    aria-hidden="true"
+                  />
+                </button>
               </h2>
-              <p className="text-muted mb-4">{category.description[lang]}</p>
 
-              <div className="accordion accordion-flush" id={`accordion-${category.id}`}>
-                {category.sections.map((section, idx) => (
-                  <div className="accordion-item border rounded-3 mb-3 overflow-hidden" key={section.id}>
-                    <h2 className="accordion-header" id={`heading-${section.id}`}>
-                      <button
-                        className="accordion-button collapsed fw-bold text-dark bg-light"
-                        type="button"
-                        data-bs-toggle="collapse"
-                        data-bs-target={`#collapse-${section.id}`}
-                        aria-expanded="false"
-                        aria-controls={`#collapse-${section.id}`}
-                      >
-                        {section.title[lang]}
-                      </button>
-                    </h2>
-                    <div
-                      id={`collapse-${section.id}`}
-                      className="accordion-collapse collapse"
-                      aria-labelledby={`heading-${section.id}`}
-                      data-bs-parent={`#accordion-${category.id}`}
-                    >
-                      <div className="accordion-body text-secondary lh-lg">
-                        {section.content[lang]}
+              {categoryOpen && (
+                <div className="programs__sections" id={`sections-${category.id}`}>
+                  {category.sections.map((section) => {
+                    const sectionKey = `${category.id}-${section.id}`;
+                    const sectionOpen = openSections.includes(sectionKey);
+                    return (
+                      <div className="programs__item" key={section.id}>
+                        <h3 className="programs__item-title">
+                          <button
+                            type="button"
+                            className={`programs__item-toggle${sectionOpen ? ' programs__toggle--open' : ''}`}
+                            onClick={() => toggleSection(sectionKey)}
+                            aria-expanded={sectionOpen}
+                            aria-controls={`content-${sectionKey}`}
+                          >
+                            <span>{section.title[lang]}</span>
+                            <ChevronDown
+                              size={20}
+                              strokeWidth={1.75}
+                              className="programs__toggle-icon"
+                              aria-hidden="true"
+                            />
+                          </button>
+                        </h3>
+                        <div
+                          className={`programs__panel${sectionOpen ? ' programs__panel--open' : ''}`}
+                          id={`content-${sectionKey}`}
+                        >
+                          <div className="programs__panel-inner">
+                            <p className="programs__content">{section.content[lang]}</p>
+                          </div>
+                        </div>
                       </div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        ))}
+                    );
+                  })}
+                </div>
+              )}
+            </section>
+          );
+        })}
       </div>
     </div>
   );
 };
 
 export default Programs;
-=======
-import { useParams } from "react-router-dom";
-
-function ProgramDetails() {
-  const { name } = useParams();
-
-  return (
-    <div>
-      <h1>Program Details</h1>
-      <p>Program Name: {name}</p>
-    </div>
-  );
-}
-
-export default ProgramDetails;
->>>>>>> 669b705 (add home,about,service feauture)
