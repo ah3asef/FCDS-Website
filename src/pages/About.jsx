@@ -19,7 +19,7 @@ import {
   Building2,
   Clock,
 } from "lucide-react";
-import "./About.css";
+import "../styles/About.css";
 import PageBanner from "../components/PageBanner/PageBanner";
 import SectionTitle from "../components/SectionTitle/SectionTitle";
 

@@ -10,17 +10,17 @@ import {
   ArrowRight,
   ArrowLeft,
 } from "lucide-react";
-import "./Home.css";
+import "../styles/Home.css";
 import heroImage from "../assets/hero.png";
 import SectionTitle from "../components/SectionTitle/SectionTitle";
 import NewsCard from "../components/NewsCard/NewsCard";
 import AnnouncementCard from "../components/AnnouncementCard/AnnouncementCard";
-import ProgramCard from "../components/ProgramCard/ProgramCard";
+import DepartmentCard from "../components/DepartmentCard/DepartmentCard";
 import ServiceCard from "../components/ServiceCard/ServiceCard";
 import EventCard from "../components/EventCard/EventCard";
 import news from "../data/news";
 import announcements from "../data/announcements";
-import programs from "../data/programs";
+import departments from "../data/departments";
 import services from "../data/services";
 import events from "../data/events";
 
@@ -138,22 +138,22 @@ function Home() {
         </div>
       </section>
 
-      {/* Programs */}
+      {/* Departments */}
       <section className="home__section home__section--tinted">
         <SectionTitle
-          title={t("home.programs.title")}
-          description={t("home.programs.description")}
+          title={t("home.departments.title")}
+          description={t("home.departments.description")}
         />
 
         <div className="home__grid">
-          {programs.map((program) => (
-            <ProgramCard key={program.id} program={program} />
+          {departments.map((department) => (
+            <DepartmentCard key={department.id} department={department} />
           ))}
         </div>
 
         <div className="home__section-action">
-          <Link to="/programs" className="home__section-link">
-            <span>{t("home.programs.viewAll")}</span>
+          <Link to="/departments" className="home__section-link">
+            <span>{t("home.departments.viewAll")}</span>
             <Arrow size={16} aria-hidden="true" />
           </Link>
         </div>

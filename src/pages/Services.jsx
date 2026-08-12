@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import "./Services.css";
+import "../styles/Services.css";
 import PageBanner from "../components/PageBanner/PageBanner";
 import SectionTitle from "../components/SectionTitle/SectionTitle";
 import ServiceCard from "../components/ServiceCard/ServiceCard";
