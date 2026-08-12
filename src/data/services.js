@@ -17,8 +17,8 @@ const services = [
       ar: "الخدمات الطلابية",
     },
     description: {
-      en: "Comprehensive support for student life, including registration, orientation programs, and access to academic and social activities.",
-      ar: "دعم شامل للحياة الطلابية، بما في ذلك التسجيل وبرامج التهيئة والوصول إلى الأنشطة الأكاديمية والاجتماعية.",
+      en: "Comprehensive support for student life: registration and add/drop, orientation programs, fee payment, and access to academic and social activities.",
+      ar: "دعم شامل للحياة الطلابية: التسجيل والحذف والإضافة، وبرامج التهيئة، وسداد الرسوم، والوصول إلى الأنشطة الأكاديمية والاجتماعية.",
     },
   },
   {
@@ -30,8 +30,8 @@ const services = [
       ar: "الإرشاد الأكاديمي",
     },
     description: {
-      en: "Dedicated advisors guide students through course selection, study plans, and career planning from enrollment to graduation.",
-      ar: "يوجه المستشارون المختصون الطلاب في اختيار المقررات والخطط الدراسية والتخطيط الوظيفي من الالتحاق وحتى التخرج.",
+      en: "Dedicated academic advisors guide students through course selection, per-program study plans, and career planning from enrollment to graduation.",
+      ar: "يرشد المرشدون الأكاديميون المختصون الطلاب في اختيار المقررات والخطط الدراسية لكل برنامج والتخطيط الوظيفي من الالتحاق وحتى التخرج.",
     },
   },
   {
@@ -43,8 +43,8 @@ const services = [
       ar: "المكتبة والمصادر الرقمية",
     },
     description: {
-      en: "A rich collection of textbooks, journals, and digital databases available to support research and self-learning.",
-      ar: "مجموعة غنية من الكتب والدوريات وقواعد البيانات الرقمية المتاحة لدعم البحث والتعلم الذاتي.",
+      en: "A rich collection of textbooks, journals, and digital databases, including access to the Egyptian Knowledge Bank, to support research and self-learning.",
+      ar: "مجموعة غنية من الكتب والدوريات وقواعد البيانات الرقمية، بما في ذلك الوصول إلى بنك المعرفة المصري، لدعم البحث والتعلم الذاتي.",
     },
   },
   {
@@ -56,8 +56,8 @@ const services = [
       ar: "خدمات تكنولوجيا المعلومات والمعامل",
     },
     description: {
-      en: "Modern computer labs, high-speed internet, email accounts, and technical support for all students and staff.",
-      ar: "معامل حاسبات حديثة وإنترنت عالي السرعة وحسابات بريد إلكتروني ودعم فني لجميع الطلاب والموظفين.",
+      en: "Modern computer labs, high-speed internet, official university email creation, and technical support for all students and staff.",
+      ar: "معامل حاسبات حديثة وإنترنت عالي السرعة وخدمة إنشاء البريد الإلكتروني الجامعي الرسمي ودعم فني لجميع الطلاب والموظفين.",
     },
   },
   {
@@ -69,8 +69,8 @@ const services = [
       ar: "شؤون الطلاب",
     },
     description: {
-      en: "Handles official documents, certificates, housing, and inquiries to make every student's academic journey smooth.",
-      ar: "تتولى إدارة المستندات الرسمية والشهادات والإسكان والاستفسارات ليكون مسار الطالب الأكاديمي سلسًا.",
+      en: "Handles official documents, certificates, complaints and withdrawal requests, exam schedules, results, and the CGPA calculator to make every student's journey smooth.",
+      ar: "تتولى إدارة المستندات الرسمية والشهادات وطلبات الشكاوى والانسحاب وجداول الامتحانات والنتائج وخدمة حساب المعدل التراكمي ليكون مسار الطالب سلسًا.",
     },
   },
   {
@@ -82,8 +82,8 @@ const services = [
       ar: "الخدمات التدريبية والوظيفية",
     },
     description: {
-      en: "Internship placements, workshops, and career guidance that connect students with leading companies and institutions.",
-      ar: "فرص التدريب العملي وورش العمل والإرشاد الوظيفي التي تربط الطلاب بكبرى الشركات والمؤسسات.",
+      en: "Internship placements, technical workshops, and career guidance that connect students with leading companies and institutions in the labor market.",
+      ar: "فرص التدريب العملي وورش العمل التقنية والإرشاد الوظيفي التي تربط الطلاب بكبرى الشركات والمؤسسات في سوق العمل.",
     },
   },
 ];

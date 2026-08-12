@@ -3,10 +3,19 @@ import {
   Eye,
   Target,
   GraduationCap,
+  Users,
+  Trophy,
+  Layers,
+  Network,
+  Briefcase,
   FlaskConical,
   Wrench,
-  HeartHandshake,
+  Lightbulb,
   BadgeCheck,
+  Heart,
+  Feather,
+  Scale,
+  ShieldCheck,
   Building2,
   Clock,
 } from "lucide-react";
@@ -16,10 +25,23 @@ import SectionTitle from "../components/SectionTitle/SectionTitle";
 
 const objectiveIcons = {
   education: GraduationCap,
+  learners: Users,
+  graduates: Trophy,
+  curriculum: Layers,
+  bridge: Network,
+  consulting: Briefcase,
   research: FlaskConical,
-  skills: Wrench,
-  community: HeartHandshake,
+  training: Wrench,
+};
+
+const valueIcons = {
+  creativity: Lightbulb,
   quality: BadgeCheck,
+  teamwork: Users,
+  belonging: Heart,
+  freedom: Feather,
+  fairness: Scale,
+  integrity: ShieldCheck,
 };
 
 function About() {
@@ -27,17 +49,30 @@ function About() {
 
   const objectiveKeys = [
     "education",
+    "learners",
+    "graduates",
+    "curriculum",
+    "bridge",
+    "consulting",
     "research",
-    "skills",
-    "community",
+    "training",
+  ];
+
+  const valueKeys = [
+    "creativity",
     "quality",
+    "teamwork",
+    "belonging",
+    "freedom",
+    "fairness",
+    "integrity",
   ];
 
   const statistics = [
-    { number: "120+", key: "programs" },
-    { number: "5000+", key: "students" },
-    { number: "200+", key: "faculty" },
-    { number: "15+", key: "years" },
+    { number: "6", key: "programs" },
+    { number: "QS 2026", key: "qs" },
+    { number: "2", key: "cohorts" },
+    { number: "548K+", key: "visitors" },
   ];
 
   return (
@@ -117,8 +152,32 @@ function About() {
         </ul>
       </section>
 
-      {/* Statistics */}
+      {/* Values */}
       <section className="about__section">
+        <SectionTitle
+          title={t("about.values.title")}
+          description={t("about.values.description")}
+        />
+
+        <ul className="about__values">
+          {valueKeys.map((key) => {
+            const Icon = valueIcons[key];
+            return (
+              <li className="about__value" key={key}>
+                <span className="about__value-icon" aria-hidden="true">
+                  <Icon size={22} strokeWidth={1.75} />
+                </span>
+                <span className="about__value-text">
+                  {t(`about.values.items.${key}`)}
+                </span>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+
+      {/* Statistics */}
+      <section className="about__section about__section--tinted">
         <SectionTitle
           title={t("about.statistics.title")}
           description={t("about.statistics.description")}

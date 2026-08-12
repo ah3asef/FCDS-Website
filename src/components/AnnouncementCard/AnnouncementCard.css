@@ -18,9 +18,17 @@
 }
 
 .announcement-card__title {
-  margin: 0 0 var(--space-3);
+  margin: 0 0 var(--space-2);
   font-size: var(--font-size-lg);
   color: var(--color-secondary);
+}
+
+.announcement-card__date {
+  margin: 0 0 var(--space-3);
+
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary);
 }
 
 .announcement-card__description {

@@ -13,6 +13,8 @@ function NewsCard({ item }) {
     <article className="news-card">
       <h3 className="news-card__title">{getLocalized(item.title, lang)}</h3>
 
+      <p className="news-card__date">{getLocalized(item.date, lang)}</p>
+
       <p className="news-card__description">
         {getLocalized(item.description, lang)}
       </p>

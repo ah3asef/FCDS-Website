@@ -340,3 +340,10 @@
     padding: var(--space-6) var(--space-4);
   }
 }
+
+@media (max-width: 400px) {
+  .home__statistics-number {
+    font-size: 26px;
+    line-height: 1.2;
+  }
+}

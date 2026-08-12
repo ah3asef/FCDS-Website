@@ -13,11 +13,13 @@ function AnnouncementCard({ item }) {
     <article className="announcement-card">
       <h3 className="announcement-card__title">{getLocalized(item.title, lang)}</h3>
 
+      <p className="announcement-card__date">{getLocalized(item.date, lang)}</p>
+
       <p className="announcement-card__description">
         {getLocalized(item.description, lang)}
       </p>
 
-      <Link to={`/announcements/${item.id}`} className="announcement-card__link">
+      <Link to="/announcements" className="announcement-card__link">
         <span>{t("home.announcements.readMore", { defaultValue: "Read More" })}</span>
         <Arrow size={16} aria-hidden="true" />
       </Link>

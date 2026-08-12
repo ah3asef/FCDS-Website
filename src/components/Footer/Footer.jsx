@@ -65,6 +65,8 @@ function Footer() {
 
         <div className="footer__section">
           <h3>{t("footer.contactTitle")}</h3>
+          <p>{t("footer.address")}</p>
+          <p>{t("footer.phone")}</p>
           <p>{t("footer.email", { defaultValue: "fcds-dean@alexu.edu.eg" })}</p>
           <p>
             <a
