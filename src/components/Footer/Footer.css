@@ -54,6 +54,27 @@
   color: var(--color-muted);
 }
 
+.social-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  flex-direction: row;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-secondary);
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.social-link:hover {
+  color: var(--color-primary);
+  transform: translateY(-1px);
+}
+
 @media (max-width: 900px) {
   .footer__container {
     grid-template-columns: 1fr 1fr;
