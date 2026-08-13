@@ -31,8 +31,8 @@ const DepartmentsDetails = () => {
             <p className="department-details__not-found-description">
               {t('departmentDetails.notFoundDescription')}
             </p>
-            <Link to="/departments" className="department-details__button">
-              {t('departmentDetails.backToDepartments')}
+            <Link to="/" className="department-details__button">
+              {lang === 'ar' ? 'العودة الى الصفحة الرئيسية' : 'Back to Home'}
             </Link>
           </div>
         </div>
