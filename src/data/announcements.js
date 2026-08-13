@@ -1,6 +1,7 @@
 const announcements = [
   {
     id: 1,
+    type: "systems",
     date: {
       en: "October 30, 2024",
       ar: "30 أكتوبر 2024",
@@ -16,6 +17,7 @@ const announcements = [
   },
   {
     id: 2,
+    type: "systems",
     date: {
       en: "Current Academic Year",
       ar: "العام الدراسي الحالي",
@@ -31,6 +33,7 @@ const announcements = [
   },
   {
     id: 3,
+    type: "academic",
     date: {
       en: "Current Academic Year",
       ar: "العام الدراسي الحالي",
@@ -46,6 +49,7 @@ const announcements = [
   },
   {
     id: 4,
+    type: "academic",
     date: {
       en: "Current Academic Year",
       ar: "العام الدراسي الحالي",

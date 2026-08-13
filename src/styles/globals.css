@@ -51,32 +51,35 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.65rem 0.95rem;
+  padding: 0.3rem;
   border-radius: var(--radius-md);
   border: 1px solid var(--color-border);
   background: var(--color-surface);
-  color: var(--color-secondary);
-  cursor: pointer;
-  transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease,
-    color 0.2s ease;
 }
 
-.language-switcher:hover {
+.language-switcher__button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.75rem;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--color-secondary);
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.language-switcher__button:hover:not(:disabled) {
   background: var(--color-accent);
-  border-color: var(--color-primary);
   color: var(--color-primary-dark);
   transform: translateY(-1px);
 }
 
-.language-switcher:active {
+.language-switcher__button:disabled {
   background: var(--color-primary);
-  border-color: var(--color-primary-dark);
-  color: white;
-  transform: translateY(0);
-}
-
-.language-switcher:active .language-switcher__icon {
-  background: var(--color-primary-dark);
+  color: var(--color-surface);
+  cursor: default;
+  opacity: 1;
 }
 
 .language-switcher__icon {
@@ -88,8 +91,12 @@ button {
   border-radius: 50%;
   background: var(--color-primary);
   color: white;
-  font-size: 0.85rem;
+  font-size: 0.75rem;
   font-weight: var(--font-weight-bold);
+}
+
+.language-switcher__button:disabled .language-switcher__icon {
+  background: var(--color-primary-dark);
 }
 
 button:focus-visible,

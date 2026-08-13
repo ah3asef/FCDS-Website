@@ -11,6 +11,97 @@
   text-align: center;
 }
 
+/* Program cards section */
+.programs__cards-section {
+  padding: var(--space-7) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.programs__cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-5);
+
+  margin-top: var(--space-6);
+}
+
+.programs__card {
+  display: flex;
+  flex-direction: column;
+
+  padding: var(--space-5);
+
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.programs__card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-soft);
+}
+
+.programs__card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 52px;
+  height: 52px;
+
+  margin-bottom: var(--space-4);
+
+  border-radius: var(--radius-md);
+  background: var(--color-accent);
+  color: var(--color-primary-dark);
+}
+
+.programs__card-title {
+  margin: 0 0 var(--space-2);
+
+  font-size: var(--font-size-lg);
+  line-height: 1.3;
+  color: var(--color-secondary);
+}
+
+.programs__card-description {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+
+  margin: 0 0 var(--space-4);
+
+  line-height: var(--line-height-body);
+  color: var(--color-muted);
+}
+
+.programs__card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+
+  margin-top: auto;
+  align-self: flex-start;
+
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.programs__card-link:hover {
+  text-decoration: underline;
+}
+
+/* Regulations */
+.programs__regulations {
+  padding-top: var(--space-7);
+}
+
 .programs__title {
   margin-bottom: var(--space-3);
 
@@ -138,6 +229,12 @@
 }
 
 /* Responsive */
+@media (max-width: 900px) {
+  .programs__cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 @media (max-width: 640px) {
   .programs__container {
     padding: var(--space-5) var(--space-4) var(--space-7);
@@ -145,6 +242,10 @@
 
   .programs__header {
     padding-bottom: var(--space-5);
+  }
+
+  .programs__cards {
+    grid-template-columns: 1fr;
   }
 
   .programs__title,
