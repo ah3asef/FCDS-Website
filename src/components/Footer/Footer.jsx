@@ -30,7 +30,7 @@ function Footer() {
             />
             <h3 className="footer__title">{t("footer.aboutTitle")}</h3>
           </div>
-          <p className="footer__description">{t("footer.description")}</p>
+      
 
           <div className="footer__social">
             <a

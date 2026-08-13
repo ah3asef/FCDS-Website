@@ -1,0 +1,23 @@
+# FCDS Website - Package requirements list
+# This project uses npm as its package manager.
+# Run `npm install` to download and install all of the packages listed below.
+# This file is a human-readable checklist; package.json is the source of truth.
+
+# Runtime dependencies
+react==19.2.8
+react-dom==19.2.8
+react-router-dom==7.18.2
+i18next==26.3.6
+react-i18next==17.0.11
+lucide-react==1.31.0
+
+# Development dependencies
+vite==8.2.0
+@vitejs/plugin-react==6.0.4
+eslint==10.8.0
+@eslint/js==10.0.1
+eslint-plugin-react-hooks==7.1.1
+eslint-plugin-react-refresh==0.5.3
+globals==17.7.0
+@types/react==19.2.17
+@types/react-dom==19.2.3

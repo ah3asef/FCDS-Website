@@ -78,7 +78,6 @@ function Navbar() {
           </span>
           <span className="navbar__logo-text">
             FCDS
-            <span className="navbar__logo-sub">Computers &amp; Data Science</span>
           </span>
         </NavLink>
 
