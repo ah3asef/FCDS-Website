@@ -7,8 +7,13 @@ import News from "../pages/News";
 import NewsDetails from "../pages/NewsDetails";
 import Announcements from "../pages/Announcements";
 import Faculty from "../pages/Faculty";
+import FacultyDetails from "../pages/FacultyDetails";
 import Programs from "../pages/Programs";
+import Contact from "../pages/Contact";
+import Departments from "../pages/Departments";
 import DepartmentDetails from "../pages/DepartmentsDetails";
+import NotFound from "../pages/NotFound";
+
 function AppRoutes() {
   return (
     <Routes>
@@ -20,11 +25,12 @@ function AppRoutes() {
       <Route path="/news/:id" element={<NewsDetails />} />
       <Route path="/announcements" element={<Announcements />} />
       <Route path="/faculty" element={<Faculty />} />
+      <Route path="/faculty/:id" element={<FacultyDetails />} />
       <Route path="/programs" element={<Programs />} />
-      <Route
-        path="/departments/:name"
-        element={<DepartmentDetails />}
-      />      
+      <Route path="/contact" element={<Contact />} />
+      <Route path="/departments" element={<Departments />} />
+      <Route path="/departments/:name" element={<DepartmentDetails />} />
+      <Route path="*" element={<NotFound />} />
     </Routes>
   );
 }

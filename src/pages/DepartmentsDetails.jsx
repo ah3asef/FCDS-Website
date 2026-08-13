@@ -1,18 +1,15 @@
-import { useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { ArrowLeft, ArrowRight, BookOpen, GraduationCap } from 'lucide-react';
 import { departmentsData } from '../data/departments';
+import { getLocalized } from '../utils/localize';
 import '../styles/DepartmentsDetails.css';
 
 const DepartmentsDetails = () => {
   const { name } = useParams();
-  const { i18n } = useTranslation();
+  const { t, i18n } = useTranslation();
   const lang = i18n.language?.startsWith('ar') ? 'ar' : 'en';
-
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [name]);
+  const Arrow = lang === 'ar' ? ArrowRight : ArrowLeft;
 
   const normalizedParam = name?.toLowerCase().replace(/\s+/g, '-');
 
@@ -29,10 +26,13 @@ const DepartmentsDetails = () => {
         <div className="department-details__container">
           <div className="department-details__not-found">
             <h2 className="department-details__not-found-title">
-              {lang === 'ar' ? 'القسم غير موجود' : 'Department Not Found'}
+              {t('departmentDetails.notFound')}
             </h2>
+            <p className="department-details__not-found-description">
+              {t('departmentDetails.notFoundDescription')}
+            </p>
             <Link to="/departments" className="department-details__button">
-              {lang === 'ar' ? 'العودة الى الصفحة الرئيسية' : 'Back to Home'}
+              {t('departmentDetails.backToDepartments')}
             </Link>
           </div>
         </div>
@@ -40,23 +40,13 @@ const DepartmentsDetails = () => {
     );
   }
 
-  const getLocalizedText = (field) => {
-    if (!field) return '';
-    if (typeof field === 'string') return field;
-    return field[lang] || field['ar'] || field['en'] || '';
-  };
-
   return (
     <div className="department-details" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
       <div className="department-details__container">
         {/* Back Button */}
-        <Link to="/" className="department-details__back">
-          {lang === 'ar' ? (
-            <ArrowRight size={18} strokeWidth={2} aria-hidden="true" />
-          ) : (
-            <ArrowLeft size={18} strokeWidth={2} aria-hidden="true" />
-          )}
-          {lang === 'ar' ? 'العودة الى الصفحة الرئيسية' : 'Back to Home'}
+        <Link to="/departments" className="department-details__back">
+          <Arrow size={18} strokeWidth={2} aria-hidden="true" />
+          {t('departmentDetails.backToDepartments')}
         </Link>
 
         {/* Hero Header */}
@@ -65,7 +55,7 @@ const DepartmentsDetails = () => {
             {department.image ? (
               <img
                 src={department.image}
-                alt={getLocalizedText(department.name)}
+                alt={getLocalized(department.name, lang)}
                 loading="lazy"
               />
             ) : (
@@ -75,17 +65,17 @@ const DepartmentsDetails = () => {
             )}
           </div>
           <h1 className="department-details__hero-title">
-            {getLocalizedText(department.name)}
+            {getLocalized(department.name, lang)}
           </h1>
           <p className="department-details__hero-description">
-            {getLocalizedText(department.description)}
+            {getLocalized(department.description, lang)}
           </p>
         </header>
 
         {/* Program Objectives */}
         <section className="department-details__objectives">
           <h3 className="department-details__objectives-title">
-            {lang === 'ar' ? `أهداف ${getLocalizedText(department.name)}` : 'Program Objectives'}
+            {t('departmentDetails.objectives')}
           </h3>
           {department.objectives?.[lang]?.length > 0 ? (
             <ol className="department-details__objectives-list">
@@ -100,7 +90,7 @@ const DepartmentsDetails = () => {
             </ol>
           ) : (
             <p className="department-details__empty">
-              {lang === 'ar' ? 'لا توجد أهداف مسجلة حالياً.' : 'No objectives listed currently.'}
+              {t('departmentDetails.noObjectives')}
             </p>
           )}
         </section>
@@ -108,7 +98,7 @@ const DepartmentsDetails = () => {
         {/* Courses */}
         <section className="department-details__courses">
           <h3 className="department-details__courses-title">
-            {lang === 'ar' ? 'المقررات الدراسية' : 'Courses'}
+            {t('departmentDetails.courses')}
           </h3>
           {department.importantCourses?.[lang]?.length > 0 ? (
             <ul className="department-details__courses-grid">
@@ -123,7 +113,7 @@ const DepartmentsDetails = () => {
             </ul>
           ) : (
             <p className="department-details__empty">
-              {lang === 'ar' ? 'لا توجد مقررات متاحة حالياً.' : 'No courses available yet.'}
+              {t('departmentDetails.noCourses')}
             </p>
           )}
         </section>

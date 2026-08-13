@@ -30,20 +30,30 @@ function LanguageSwitcher() {
   };
 
   return (
-    <div>
+    <div className="language-switcher" role="group" aria-label="Language">
       <button
         type="button"
+        className="language-switcher__button"
         onClick={() => changeLanguage("en")}
         disabled={i18n.language === "en"}
+        aria-pressed={i18n.language === "en"}
       >
+        <span className="language-switcher__icon" aria-hidden="true">
+          EN
+        </span>
         English
       </button>
 
       <button
         type="button"
+        className="language-switcher__button"
         onClick={() => changeLanguage("ar")}
         disabled={i18n.language === "ar"}
+        aria-pressed={i18n.language === "ar"}
       >
+        <span className="language-switcher__icon" aria-hidden="true">
+          ع
+        </span>
         العربية
       </button>
     </div>

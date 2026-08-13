@@ -1,16 +1,12 @@
 import AppRoutes from "./routes/AppRoutes";
-import Navbar from "./components/Navbar/Navbar";
-import Footer from "./components/Footer/Footer";
+import MainLayout from "./layouts/MainLayout";
+
 function App() {
   return (
-    <>
-      <Navbar />
-      <main className="app-content">
-        <AppRoutes />
-      </main>
-      <Footer />
-    </>
+    <MainLayout>
+      <AppRoutes />
+    </MainLayout>
   );
 }
 
-export default App
+export default App;
